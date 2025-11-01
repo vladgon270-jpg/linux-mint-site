@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Linux Mint - Элегантная, современная и удобная операционная система</title>
+    <style>
+        /* Основные стили */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #f5f5f5;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Шапка */
+        header {
+            background: linear-gradient(135deg, #87C540 0%, #6BA539 100%);
+            color: white;
+            padding: 20px 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+        
+        .logo img {
+            height: 50px;
+            margin-right: 15px;
+        }
+        
+        .logo h1 {
+            font-size: 1.8rem;
+            font-weight: 600;
+        }
+        
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+        
+        nav ul li {
+            margin-left: 20px;
+        }
+        
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: all 0.3s ease;
+        }
+        
+        nav ul li a:hover {
+            text-decoration: underline;
+        }
+        
+        /* Основной контент */
+        .hero {
+            background-color: white;
+            padding: 60px 0;
+            text-align: center;
+            margin-bottom: 40px;
+            border-radius: 0 0 10px 10px;
+            box-shadow: 0 2px 15px rgba(0,0,0,0.05);
+        }
+        
+        .hero h2 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+            color: #333;
+        }
+        
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 800px;
+            margin: 0 auto 30px;
+            color: #666;
+        }
+        
+        .btn {
+            display: inline-block;
+            background-color: #87C540;
+            color: white;
+            padding: 12px 30px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+        }
+        
+        .btn:hover {
+            background-color: #6BA539;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        
+        /* Секции */
+        section {
+            margin-bottom: 50px;
+        }
+        
+        .section-title {
+            font-size: 2rem;
+            margin-bottom: 30px;
+            text-align: center;
+            color: #333;
+            position: relative;
+        }
+        
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 80px;
+            height: 4px;
+            background-color: #87C540;
+            margin: 10px auto;
+            border-radius: 2px;
+        }
+        
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-bottom: 50px;
+        }
+        
+        .feature-card {
+            background-color: white;
+            border-radius: 8px;
+            padding: 25px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease;
+        }
+        
+        .feature-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .feature-card h3 {
+            color: #87C540;
+            margin-bottom: 15px;
+            font-size: 1.4rem;
+        }
+        
+        .feature-card p {
+            color: #666;
+        }
+        
+        .versions {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+        
+        .version-card {
+            background-color: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease;
+        }
+        
+        .version-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .version-card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+        
+        .version-info {
+            padding: 20px;
+        }
+        
+        .version-info h3 {
+            margin-bottom: 10px;
+            color: #333;
+        }
+        
+        .version-info p {
+            color: #666;
+            margin-bottom: 15px;
+        }
+        
+        /* Ссылки */
+        .links {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+        
+        .link-card {
+            background-color: white;
+            border-radius: 8px;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            transition: all 0.3s ease;
+        }
+        
+        .link-card:hover {
+            background-color: #f9f9f9;
+            transform: translateY(-3px);
+        }
+        
+        .link-card a {
+            color: #87C540;
+            text-decoration: none;
+            font-weight: 600;
+            display: block;
+        }
+        
+        .link-card a:hover {
+            text-decoration: underline;
+        }
+        
+        /* Подвал */
+        footer {
+            background-color: #333;
+            color: white;
+            padding: 40px 0 20px;
+            margin-top: 50px;
+        }
+        
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-bottom: 30px;
+        }
+        
+        .footer-section h3 {
+            margin-bottom: 20px;
+            font-size: 1.2rem;
+            color: #87C540;
+        }
+        
+        .footer-section p, .footer-section a {
+            color: #ccc;
+            margin-bottom: 10px;
+            display: block;
+            text-decoration: none;
+        }
+        
+        .footer-section a:hover {
+            color: white;
+            text-decoration: underline;
+        }
+        
+        .copyright {
+            text-align: center;
+            padding-top: 20px;
+            border-top: 1px solid #444;
+            color: #999;
+            font-size: 0.9rem;
+        }
+        
+        /* Адаптивность */
+        @media (max-width: 768px) {
+            .header-content {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            nav ul {
+                margin-top: 20px;
+                justify-content: center;
+            }
+            
+            nav ul li {
+                margin: 0 10px;
+            }
+            
+            .hero h2 {
+                font-size: 2rem;
+            }
+            
+            .hero p {
+                font-size: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Шапка сайта -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <img src="https://www.linuxmint.com/img/logo-mono.svg" alt="Linux Mint Logo">
+                    <h1>Linux Mint</h1>
+                </div>
+                <nav>
+                    <ul>
+                        <li><a href="#about">О системе</a></li>
+                        <li><a href="#versions">Версии</a></li>
+                        <li><a href="#features">Преимущества</a></li>
+                        <li><a href="#links">Ссылки</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Основной контент -->
+    <main class="container">
+        <!-- Герой-секция -->
+        <section class="hero">
+            <h2>Элегантная, современная и удобная операционная система</h2>
+            <p>Linux Mint — это операционная система для настольных компьютеров, разработанная для работы "из коробки" и полная приложений для удовлетворения большинства потребностей пользователей.</p>
+            <a href="https://linuxmint.com/download.php" class="btn" target="_blank">Скачать Linux Mint</a>
+        </section>
+
+        <!-- О системе -->
+        <section id="about">
+            <h2 class="section-title">О системе Linux Mint</h2>
+            <div class="features">
+                <div class="feature-card">
+                    <h3>Простота использования</h3>
+                    <p>Linux Mint разработан для простоты и удобства. Он предоставляет элегантный и современный интерфейс, который интуитивно понятен даже для новичков.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Полная комплектация</h3>
+                    <p>Система поставляется с полным набором приложений для работы, мультимедиа и развлечений, включая офисный пакет, браузер, медиаплеер и многое другое.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Надежность и безопасность</h3>
+                    <p>Linux Mint известен своей стабильностью и безопасностью. Он менее подвержен вирусам и вредоносному ПО по сравнению с другими операционными системами.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Версии -->
+        <section id="versions">
+            <h2 class="section-title">Основные версии</h2>
+            <div class="versions">
+                <div class="version-card">
+                    <img src="https://www.linuxmint.com/pictures/screenshots/uma/cinnamon.png" alt="Cinnamon Edition">
+                    <div class="version-info">
+                        <h3>Cinnamon Edition</h3>
+                        <p>Современная и инновационная среда рабочего стола с традиционным расположением элементов.</p>
+                        <a href="https://www.linuxmint.com/edition.php?id=302" class="btn" target="_blank">Подробнее</a>
+                    </div>
+                </div>
+                <div class="version-card">
+                    <img src="https://www.linuxmint.com/pictures/screenshots/uma/mate.png" alt="MATE Edition">
+                    <div class="version-info">
+                        <h3>MATE Edition</h3>
+                        <p>Классическая среда рабочего стола, продолжающая традиции GNOME 2, стабильная и быстрая.</p>
+                        <a href="https://www.linuxmint.com/edition.php?id=300" class="btn" target="_blank">Подробнее</a>
+                    </div>
+                </div>
+                <div class="version-card">
+                    <img src="https://www.linuxmint.com/pictures/screenshots/uma/xfce.png" alt="Xfce Edition">
+                    <div class="version-info">
+                        <h3>Xfce Edition</h3>
+                        <p>Легковесная и стабильная среда рабочего стола, идеально подходящая для старых компьютеров.</p>
+                        <a href="https://www.linuxmint.com/edition.php?id=301" class="btn" target="_blank">Подробнее</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Преимущества -->
+        <section id="features">
+            <h2 class="section-title">Преимущества Linux Mint</h2>
+            <div class="features">
+                <div class="feature-card">
+                    <h3>Бесплатность</h3>
+                    <p>Linux Mint полностью бесплатен и с открытым исходным кодом. Вы можете свободно использовать, изменять и распространять его.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Поддержка сообщества</h3>
+                    <p>Активное сообщество пользователей и разработчиков обеспечивает постоянную поддержку, обновления и помощь.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Совместимость</h3>
+                    <p>Linux Mint совместим с большинством аппаратного обеспечения и может работать параллельно с другими операционными системами.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Ссылки -->
+        <section id="links">
+            <h2 class="section-title">Полезные ссылки</h2>
+            <div class="links">
+                <div class="link-card">
+                    <a href="https://linuxmint.com/" target="_blank">Официальный сайт</a>
+                </div>
+                <div class="link-card">
+                    <a href="https://linuxmint.com/documentation.php" target="_blank">Документация</a>
+                </div>
+                <div class="link-card">
+                    <a href="https://forums.linuxmint.com/" target="_blank">Форум сообщества</a>
+                </div>
+                <div class="link-card">
+                    <a href="https://blog.linuxmint.com/" target="_blank">Блог разработчиков</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Подвал -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>О Linux Mint</h3>
+                    <p>Linux Mint — это современная, элегантная и удобная операционная система, которая является отличной альтернативой коммерческим ОС.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Быстрые ссылки</h3>
+                    <a href="#about">О системе</a>
+                    <a href="#versions">Версии</a>
+                    <a href="#features">Преимущества</a>
+                    <a href="#links">Ссылки</a>
+                </div>
+                <div class="footer-section">
+                    <h3>Официальные ресурсы</h3>
+                    <a href="https://linuxmint.com/" target="_blank">Официальный сайт</a>
+                    <a href="https://linuxmint.com/download.php" target="_blank">Скачать</a>
+                    <a href="https://forums.linuxmint.com/" target="_blank">Форум</a>
+                    <a href="https://blog.linuxmint.com/" target="_blank">Блог</a>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2023 Информационный сайт о Linux Mint. Все права на Linux Mint принадлежат их законным владельцам.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Плавная прокрутка к якорям
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if(targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if(targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+        
+        // Добавление класса при прокрутке для шапки
+        window.addEventListener('scroll', function() {
+            const header = document.querySelector('header');
+            if(window.scrollY > 50) {
+                header.style.boxShadow = '0 5px 15px rgba(0,0,0,0.1)';
+            } else {
+                header.style.boxShadow = '0 2px 10px rgba(0,0,0,0.1)';
+            }
+        });
+    </script>
+</body>
+</html>
